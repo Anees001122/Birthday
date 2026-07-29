@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sumreen Api ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#ff6fa9,#ffb6d9,#ffe6f2);
+
+overflow:hidden;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+height:100vh;
+
+}
+
+.bg{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+overflow:hidden;
+
+z-index:-1;
+
+}
+
+.heartFloat{
+
+position:absolute;
+
+font-size:25px;
+
+animation:float 10s linear infinite;
+
+opacity:.8;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(100vh) rotate(0deg);
+
+}
+
+100%{
+
+transform:translateY(-120vh) rotate(360deg);
+
+}
+
+}
+
+.container{
+
+width:92%;
+
+max-width:850px;
+
+text-align:center;
+
+}
+
+#heartBox{
+
+cursor:pointer;
+
+animation:beat 1.2s infinite;
+
+}
+
+#heart{
+
+font-size:120px;
+
+filter:drop-shadow(0 0 15px red);
+
+}
+
+.tap{
+
+color:white;
+
+font-size:24px;
+
+margin-top:20px;
+
+font-weight:bold;
+
+}
+
+@keyframes beat{
+
+50%{
+
+transform:scale(1.12);
+
+}
+
+}
+
+.card{
+
+display:none;
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(15px);
+
+border-radius:30px;
+
+padding:35px;
+
+box-shadow:0 0 30px rgba(255,255,255,.4);
+
+color:white;
+
+animation:fade .8s;
+
+max-height:90vh;
+
+overflow:auto;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:scale(.8);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+h1{
+
+font-family:"Great Vibes",cursive;
+
+font-size:62px;
+
+margin-bottom:20px;
+
+text-shadow:0 0 15px deeppink;
+
+}
+
+#typing{
+
+font-size:21px;
+
+line-height:1.9;
+
+white-space:pre-line;
+
+}
+
+button{
+
+margin-top:25px;
+
+padding:15px 40px;
+
+border:none;
+
+border-radius:50px;
+
+font-size:20px;
+
+cursor:pointer;
+
+background:white;
+
+color:#ff2d75;
+
+font-weight:bold;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="bg" id="bg"></div>
+
+<div class="container">
+
+<div id="heartBox" onclick="openGift()">
+
+<div id="heart">❤️</div>
+
+<div class="tap">
+
+Tap The Heart ❤️
+
+</div>
+
+</div>
+
+<div class="card" id="card">
+
+<h1>Happy Birthday Sumreen Api ❤️</h1>
+
+<div id="typing"></div>
+
+<button onclick="showPart2()">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+for(let i=0;i<40;i++){
+
+let h=document.createElement("div");
+
+h.className="heartFloat";
+
+h.innerHTML="💖";
+
+h.style.left=Math.random()*100+"%";
+
+h.style.animationDuration=(6+Math.random()*6)+"s";
+
+h.style.fontSize=(18+Math.random()*25)+"px";
+
+document.getElementById("bg").appendChild(h);
+
+}
+
+const intro=`❤️
+
+Agar aap yahan tak aa gayi hain...
+
+To samajh jaiye...
+
+Yeh page sirf aur sirf
+
+Aap ke liye banaya gaya hai.
+
+🌸 Sumreen Api 🌸
+
+Aap meri life ki un logon mein se hain
+
+jin ki importance
+
+sirf words mein explain nahi ki ja sakti.
+
+Main chahta tha
+
+ke is birthday par
+
+main sirf ek simple message na bhejun...
+
+Balke
+
+aap ke liye ek aisa surprise banaun
+
+jo hamesha yaad rahe.
+
+Yeh chhoti si website...
+
+Meri taraf se
+
+sirf aap ke liye...
+
+Dil se ❤️`;
+
+let i=0;
+
+function openGift(){
+
+document.getElementById("heartBox").style.display="none";
+
+document.getElementById("card").style.display="block";
+
+typing();
+
+}
+
+function typing(){
+
+if(i<intro.length){
+
+document.getElementById("typing").innerHTML+=intro.charAt(i);
+
+i++;
+
+setTimeout(typing,30);
+
+}
+
+}
+
+function showPart2(){
+
+// Part 2 mein complete birthday message ayega
+
+}
+  const birthdayMessage = `🎂❤️
+
+✨ Happy Birthday Meri Pyari Sumreen Api ✨
+
+Aaj ka din mere liye bohat hi khaas hai,
+kyun ke aaj meri sab se pyari
+Sumreen Api ka birthday hai. ❤️
+
+Allah Pak ka lakh lakh shukar hai
+ke unhon ne mujhe aap jaisi
+caring, loving aur samajhdar
+behen ata ki.
+
+🤲 Meri dil se dua hai...
+
+Allah Pak aap ko hamesha sehat,
+khushiyan, sukoon aur lambi zindagi
+ata farmaye.
+
+Har naya din aap ke liye
+rehmat, barkat aur kamyabi
+le kar aaye.
+
+Aap ki har jaiz dua qubool ho.
+
+Har khwab poora ho.
+
+Kabhi kisi gham ka saya
+aap par na pade.
+
+❤️ Sumreen Api...
+
+Shayad main har baar
+apni feelings ko
+lafzon mein bayan na kar paun...
+
+Lekin itna zaroor jaanta hoon
+ke aap meri zindagi ki
+sab se qeemti blessings mein se ek hain.
+
+Aap ne hamesha
+meri fikr ki...
+
+Mujhe samjha...
+
+Mera saath diya...
+
+Aur har mushkil waqt mein
+meri himmat bani.
+
+Us sab ke liye...
+
+Dil se...
+Thank You. ❤️
+
+🌹
+
+Agar Allah se
+aaj sirf ek hi dua maangni ho...
+
+To woh yahi hogi...
+
+Ke aap hamesha
+isi tarah hansti muskuraati rahain...
+
+Aur Allah Pak
+aap ko duniya aur aakhirat
+ki har khushi naseeb farmaye.
+
+Ameen. 🤲❤️
+
+🎁
+
+Abhi surprise khatam nahi hua...
+
+Neeche ek aur button hai...
+
+Us par click karna...
+
+Kyun ke sab se pyari baat
+abhi baqi hai... ❤️`;
+
+function showPart2(){
+
+document.getElementById("typing").innerHTML="";
+
+let n=0;
+
+function typeBirthday(){
+
+if(n<birthdayMessage.length){
+
+document.getElementById("typing").innerHTML+=birthdayMessage.charAt(n);
+
+n++;
+
+setTimeout(typeBirthday,28);
+
+}else{
+
+document.querySelector("button").innerHTML="Final Surprise ❤️";
+document.querySelector("button").setAttribute("onclick","finalSurprise()");
+
+}
+
+}
+
+typeBirthday();
+
+}
+
+function finalSurprise(){
+
+document.getElementById("typing").innerHTML=`
+
+<div style="font-size:70px;margin:10px;">🎂❤️🎉</div>
+
+<h2 style="font-family:'Great Vibes',cursive;
+font-size:58px;
+color:#fff;
+margin-bottom:20px;">
+
+We Love You,
+Sumreen Api ❤️
+
+</h2>
+
+<p style="font-size:22px;
+line-height:2;
+color:white;">
+
+Aap sirf meri Bari Behen nahi...
+
+Meri duaon ka hissa bhi hain.
+
+Allah Pak hamesha
+aap ko apni hifazat mein rakhe.
+
+Har qadam par
+kamyabi ata farmaye.
+
+Har gham ko
+khushiyon mein badal de.
+
+Har dua qubool kare.
+
+Har muskurahat
+hamesha salamat rakhe.
+
+Aur aap ki zindagi
+hamesha mohabbat,
+rehmat aur barkat se
+bhari rahe.
+
+🤲 Ameen.
+
+❤️ Happy Birthday Once Again
+Meri Pyari Sumreen Api ❤️
+
+Made With Endless Love 💖
+
+</p>
+
+`;
+
+startCelebration();
+
+}
+  function startCelebration(){
+
+// Balloons
+for(let i=0;i<20;i++){
+
+let b=document.createElement("div");
+
+b.innerHTML="🎈";
+
+b.style.position="fixed";
+b.style.left=Math.random()*100+"%";
+b.style.bottom="-60px";
+b.style.fontSize=(30+Math.random()*30)+"px";
+b.style.animation="balloonUp "+(6+Math.random()*4)+"s linear infinite";
+
+document.body.appendChild(b);
+
+}
+
+// Hearts
+setInterval(()=>{
+
+let h=document.createElement("div");
+
+h.innerHTML="❤️";
+
+h.style.position="fixed";
+h.style.left=Math.random()*100+"%";
+h.style.bottom="-20px";
+h.style.fontSize=(20+Math.random()*25)+"px";
+h.style.animation="heartUp 5s linear forwards";
+
+document.body.appendChild(h);
+
+setTimeout(()=>h.remove(),5000);
+
+},300);
+
+}
+
+const style=document.createElement("style");
+
+style.innerHTML=`
+
+@keyframes balloonUp{
+
+0%{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes heartUp{
+
+0%{
+
+transform:translateY(0) scale(.6);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-110vh) scale(1.6);
+
+opacity:0;
+
+}
+
+}
+
+.musicBtn{
+
+position:fixed;
+
+right:20px;
+
+bottom:20px;
+
+padding:14px 20px;
+
+border-radius:40px;
+
+border:none;
+
+background:#ff2d75;
+
+color:white;
+
+font-size:18px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+box-shadow:0 0 20px rgba(0,0,0,.25);
+
+}
+
+`;
+
+document.head.appendChild(style);
+
+// Music Button
+let btn=document.createElement("button");
+
+btn.className="musicBtn";
+
+btn.innerHTML="🎵 Music";
+
+btn.onclick=function(){
+
+alert("Yahan apni birthday music ki MP3 file add kar sakte hain.");
+
+};
+
+document.body.appendChild(btn);
+
+</script>
+
+</body>
+
+</html>
